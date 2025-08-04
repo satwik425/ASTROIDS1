@@ -1,0 +1,11 @@
+void game::collision(){
+  Vector2 as {ast[0].M3_m20,ast[0].M3_m21};
+	for(int i=0;i<400;i++){
+     Rectangle r={spaceship::lasers[i].position.x,spaceship::lasers[i].position.y,4,16};
+	 if(CheckCollisionCircleRec(as,ast[0].Health,r)){
+       spaceship.lasers[i].active=false;
+        ast[0].active=false;
+    }
+}
+}
+
